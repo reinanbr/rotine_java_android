@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Categoria: Notificações -->
+    <PreferenceCategory
+        android:title="Notificações"
+        app:iconSpaceReserved="false">
+
+        <SwitchPreferenceCompat
+            android:defaultValue="true"
+            android:key="notifications_enabled"
+            android:summary="@string/notifications_summary"
+            android:title="@string/notifications"
+            app:iconSpaceReserved="false" />
+
+    </PreferenceCategory>
+
+    <!-- Categoria: Dados -->
+    <PreferenceCategory
+        android:title="Dados"
+        app:iconSpaceReserved="false">
+
+        <Preference
+            android:key="reset_data"
+            android:summary="@string/reset_data_summary"
+            android:title="@string/reset_data"
+            app:iconSpaceReserved="false" />
+
+    </PreferenceCategory>
+
+    <!-- Categoria: Sobre -->
+    <PreferenceCategory
+        android:title="Sobre"
+        app:iconSpaceReserved="false">
+
+        <Preference
+            android:key="about_app"
+            android:summary="Informações sobre o aplicativo"
+            android:title="@string/about_app"
+            app:iconSpaceReserved="false" />
+
+        <Preference
+            android:key="share_app"
+            android:summary="Compartilhe com seus amigos"
+            android:title="@string/share_app"
+            app:iconSpaceReserved="false" />
+
+    </PreferenceCategory>
+
+</PreferenceScreen>

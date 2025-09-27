@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Rotine</string>
+    
+    <!-- Navigation -->
+    <string name="title_routine">Rotinas</string>
+    <string name="title_statistics">Estatísticas</string>
+    <string name="title_settings">Configurações</string>
+    
+    <!-- Add/Edit Routine -->
+    <string name="add_routine">Adicionar Rotina</string>
+    <string name="edit_routine">Editar Rotina</string>
+    <string name="routine_name">Nome da rotina</string>
+    <string name="select_time">Selecionar horário</string>
+    <string name="select_time_button">Toque para selecionar horário</string>
+    <string name="select_days">Dias da semana</string>
+    <string name="routine_tip">Dica: Você receberá notificações nos horários configurados para cada dia selecionado.</string>
+    <string name="save">Salvar</string>
+    
+    <!-- Routine Fragment -->
+    <string name="filter_by_day">Filtrar por dia</string>
+    <string name="no_routines_found">Nenhuma rotina encontrada.\nToque no + para adicionar uma nova rotina.</string>
+    <string name="search_routines">Buscar rotinas</string>
+    <string name="reset_completions">Resetar conclusões</string>
+    
+    <!-- Statistics -->
+    <string name="current_week">Semana Atual</string>
+    <string name="completion_rate">Taxa de Conclusão</string>
+    <string name="completed_routines">Rotinas Concluídas</string>
+    <string name="current_week_progress">Progresso da Semana</string>
+    <string name="weekly_progress">Progresso Semanal</string>
+    <string name="weekly_history">Histórico Semanal</string>
+    
+    <!-- Settings -->
+    <string name="notifications">Notificações</string>
+    <string name="notifications_summary">Receber lembretes das rotinas</string>
+    <string name="about_app">Sobre o aplicativo</string>
+    <string name="reset_data">Resetar dados</string>
+    <string name="reset_data_summary">Deletar todas as rotinas e dados</string>
+    <string name="share_app">Compartilhar aplicativo</string>
+    
+    <!-- Days of Week -->
+    <string name="monday">Segunda</string>
+    <string name="tuesday">Terça</string>
+    <string name="wednesday">Quarta</string>
+    <string name="thursday">Quinta</string>
+    <string name="friday">Sexta</string>
+    <string name="saturday">Sábado</string>
+    <string name="sunday">Domingo</string>
+    
+    <!-- Messages -->
+    <string name="routine_created">Rotina criada com sucesso!</string>
+    <string name="routine_updated">Rotina atualizada com sucesso!</string>
+    <string name="routine_deleted">Rotina deletada</string>
+    <string name="routine_completed">Rotina concluída!</string>
+    <string name="routine_uncompleted">Rotina desmarcada</string>
+    <string name="name_required">Nome é obrigatório</string>
+    <string name="select_days_required">Selecione pelo menos um dia</string>
+    <string name="select_time_required">Selecione um horário</string>
+    
+    <!-- Notifications -->
+    <string name="routine_reminder">Hora da sua rotina!</string>
+    <string name="routine_reminder_text">É hora de realizar: %s</string>
+    
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancelar</string>
+    <string name="delete">Deletar</string>
+    <string name="edit">Editar</string>
+    <string name="confirm">Confirmar</string>
+    <string name="undo">Desfazer</string>
+    <string name="loading">Carregando...</string>
+</resources>
